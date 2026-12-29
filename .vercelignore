@@ -1,0 +1,8 @@
+.env
+.venv
+.claude
+runs
+tests
+evals/results
+__pycache__
+*.pyc
